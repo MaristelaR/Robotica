@@ -1,0 +1,27 @@
+slam_toolbox:
+  ros__parameters:
+    use_sim_time: true
+
+    # Modo de mapeamento
+    mode: mapping
+
+    # Frames do robô
+    map_frame: map
+    odom_frame: odom
+    base_frame: chassis
+
+    # Sensor LiDAR
+    scan_topic: /scan
+
+    # Frequência e processamento
+    scan_queue_size: 1
+    minimum_time_interval: 0.1
+    transform_timeout: 0.2
+    tf_buffer_duration: 30.0
+
+    # Resolução do mapa
+    resolution: 0.05
+    max_laser_range: 10.0
+
+    # Publicação do mapa
+    map_update_interval: 2.0
